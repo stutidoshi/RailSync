@@ -1,5 +1,8 @@
 # RailSync-AI
 
+<img width="1280" height="620" alt="1" src="https://github.com/user-attachments/assets/487d77e4-3ce4-415a-841f-f291ad0e1775" />
+
+
 AI-powered automatic block planning and operations control centre prototype built for **Smart India Hackathon 2026** (Transportation & Logistics).
 
 ## The Problem
